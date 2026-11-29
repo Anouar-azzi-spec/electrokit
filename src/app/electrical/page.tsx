@@ -6,7 +6,7 @@ export default function ElectricalPage() {
       <div className="max-w-2xl w-full">
 
         <h1 className="text-4xl font-bold mb-6">
-          Electrical Fundamentals ⚡
+          Quick Tools ⚡ 
         </h1>
 
         <Link

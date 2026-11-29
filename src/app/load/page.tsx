@@ -10,14 +10,14 @@ export default function LoadCalculatorPage() {
   const [heater, setHeater] = useState("");
   const [other, setOther] = useState("");
 
-  const totalLoad =
+  const totalLoadinstallation =
     Number(lighting || 0) +
     Number(sockets || 0) +
     Number(ac || 0) +
     Number(heater || 0) +
     Number(other || 0);
 
-  const current = totalLoad / 230;
+  const current = totalLoadinstallation / 230;
 
   function breakerSize(current: number) {
     if (current <= 10) return "10 A";
@@ -37,10 +37,10 @@ export default function LoadCalculatorPage() {
         </h1>
 
         <Link
-          href="/"
+          href="/installation"
           className="text-blue-600 hover:underline mb-4 block"
         >
-          ← Back to Home
+          ← Back to Installation Toolkit
         </Link>
 
         <label className="block mb-2">
@@ -102,7 +102,7 @@ export default function LoadCalculatorPage() {
 
           <p>
             <strong>Total Load:</strong>{" "}
-            {totalLoad.toFixed(0)} W
+            {totalLoadinstallation.toFixed(0)} W
           </p>
 
           <p>

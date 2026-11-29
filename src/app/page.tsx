@@ -20,7 +20,7 @@ export default function Home() {
 
 
       <p className="text-xl text-gray-700 mb-2 text-center">
-       Simple Electrical Engineering Tools
+       Built for Real-World Electrical Work and Engineering Projects
       </p>
 
       <p className="text-gray-500 mb-8 text-center max-w-md">
@@ -31,7 +31,7 @@ export default function Home() {
       <div 
         className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl w-full">
         <Link href="/electrical"className="p-6 bg-white rounded-xl shadow text-center hover:scale-105 hover:shadow-xl transition duration-200">
-         Electrical Fundamentals ⚡
+          Quick Tools  ⚡
         </Link>
 
        <Link href="/installation" className="p-6 bg-green-200 rounded-xl shadow text-center hover:scale-105 hover:shadow-xl transition duration-200">

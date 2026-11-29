@@ -23,10 +23,10 @@ export default function SolarCalculatorPage() {
         </h1>
 
         <Link
-          href="/"
+          href="/solar"
           className="text-blue-600 hover:underline mb-4 block"
         >
-          ← Back to Home
+          ← Back to Solar Toolkit
         </Link>
 
         <label className="block mb-2">

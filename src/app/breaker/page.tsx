@@ -24,10 +24,10 @@ export default function BreakerPage() {
         </h1>
 
         <Link
-          href="/"
+          href="/installation"
           className="text-blue-600 hover:underline mb-4 block"
         >
-          ← Back to Home
+          ← Back to Installation Toolkit
         </Link>
 
         <label className="block mb-2">
