@@ -10,8 +10,9 @@ export default function AboutPage() {
         </h1>
 
         <p className="mb-4 text-gray-700">
-          ElectroKit is a bilingual electrical engineering toolkit built for
-          students, electricians, technicians, and engineers.
+          ElectroKit is an engineering toolbox built for real-world electrical work and engineering projects.
+          The platform provides practical calculators and tools for electricians, technicians, students, and engineers across installation, solar energy, and electronics disciplines.
+          ElectroKit is available in English and French and can be installed on desktop and mobile devices.
         </p>
 
         <p className="mb-4 text-gray-700">
@@ -32,7 +33,7 @@ export default function AboutPage() {
         <div className="mb-6 text-gray-700">
 
           <p className="font-semibold mb-2">
-            ⚡ Electrical Fundamentals
+            ⚡ Quick Tools
           </p>
 
           <ul className="list-disc ml-6 mb-4">
@@ -55,13 +56,26 @@ export default function AboutPage() {
           <p className="font-semibold mb-2">
             ☀️ Solar Toolkit
           </p>
-
           <ul className="list-disc ml-6">
             <li>Solar Panel Calculator</li>
             <li>Battery Bank Calculator</li>
             <li>Inverter Calculator</li>
           </ul>
-
+          <p className="font-semibold mb-2">
+            🔌 Electronics Toolkit
+          </p>
+          <ul className="list-disc ml-6">
+            <li> LED Resistor Calculator</li>
+            <li>Voltage Divider Calculator</li>
+            <li>Resistor Color Code Decoder</li>
+            <li>Battery Runtime Calculator</li>
+            <li>PCB Trace Width Calculator</li>
+            <li>Capacitor Code Decoder</li>
+            <li>Pull-Up Resistor Calculator</li>
+            <li>ADC Resolution Calculator</li>
+            <li>Logic Level Divider Calculator</li>
+            <li>UART Baud Rate Calculator</li>
+          </ul>
         </div>
 
         <h2 className="text-2xl font-bold mb-3">
@@ -82,7 +96,7 @@ export default function AboutPage() {
         </h2>
 
         <p className="mb-6 text-gray-700">
-          ElectroKit v2.2
+          ElectroKit v2.4
         </p>
 
         <p className="mb-6 text-gray-700">
